@@ -46,6 +46,8 @@ Released versions are on the [releases page](https://github.com/bobbyiliev/intro
 - [Testing](ebook/en/content/014-testing.md)
 - [Deployment](ebook/en/content/015-deployment.md)
 - [Going Further](ebook/en/content/016-going-further.md)
+- [Appendix: Laravel PHP to Laravel Go](ebook/en/content/017-laravel-php-to-laravel-go.md)
+- [Wrap Up](ebook/en/content/999-wrap-up.md)
 
 ## Sponsors
 

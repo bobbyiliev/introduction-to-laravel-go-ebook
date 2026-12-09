@@ -153,7 +153,7 @@ The `|` passes the title as the last argument of `default`, which returns `.URL`
 
 The list now shows `https://go.dev/blog` as the link text, and its page has the title `https://go.dev/blog · Links`.
 
-<!-- diagram: validation-flow: a POST to /links goes through the CSRF check, then r.Validate; invalid browser input redirects back to the form with errors and old input, invalid JSON input gets a 422, valid input is stored and redirects to the list with a flash message -->
+![A POST to /links passes the CSRF check, which answers 403 without a token, and then r.Validate, which sends invalid browser input back to the form with errors and old input, gives a JSON client a 422 with the errors, and saves valid input and redirects to the list with a flash message](../assets/images/validation-flow.png)
 
 ## CSRF protection
 

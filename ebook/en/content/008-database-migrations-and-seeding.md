@@ -244,7 +244,7 @@ Database seeded.
 
 The Authentication and Authorization chapter replaces the starter's seeder with one that creates the user Alex Doe.
 
-<!-- diagram: migrate-and-seed: make:migration writes a file and adds it to All in migrations.go; migrate runs pending entries and records them in the migrations table; db:seed runs the seeders in All, which call factories that insert rows -->
+![The laravel make:migration command writes a new migration file and adds it to All in migrations.go, laravel migrate runs the pending entries in migrations.All and records each name in the migrations table, and laravel db:seed runs the seeders in seeders.All, which use factories.Link to insert rows into the links table](../assets/images/migrate-and-seed.png)
 
 Check the rows in `psql`. Your titles and URLs are different, because the faker picks random values:
 

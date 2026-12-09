@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 308" width="800" height="308">
+  <defs>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0089ab"/>
+    </marker>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6270"/>
+    </marker>
+  </defs>
+  <rect x="0.75" y="0.75" width="798.5" height="306.5" rx="14" fill="#fbfbf9" stroke="#e3e3df" stroke-width="1.5"/>
+
+  <g font-family="Inter, sans-serif" fill="#1f2328">
+    <!-- request -->
+    <rect x="20" y="114" width="124" height="80" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="82" y="148" font-size="15" fill="#5b6270" text-anchor="middle">form</text>
+    <text x="82" y="172" font-family="JetBrains Mono, monospace" font-size="16" font-weight="600" text-anchor="middle">POST /links</text>
+
+    <!-- CSRF -->
+    <rect x="172" y="114" width="136" height="80" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="240" y="148" font-size="16" font-weight="600" text-anchor="middle">CSRF check</text>
+    <text x="240" y="172" font-size="15" fill="#5b6270" text-anchor="middle">middleware</text>
+
+    <rect x="172" y="236" width="136" height="52" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="240" y="267" font-size="15" fill="#5b6270" text-anchor="middle"><tspan font-family="JetBrains Mono, monospace" font-weight="600" fill="#1f2328">403</tspan> Forbidden</text>
+
+    <!-- validate -->
+    <rect x="336" y="114" width="176" height="80" rx="10" fill="#e0f4f9" stroke="#0089ab" stroke-width="1.5"/>
+    <text x="424" y="148" font-family="JetBrains Mono, monospace" font-size="16" font-weight="600" text-anchor="middle">r.Validate</text>
+    <text x="424" y="172" font-family="JetBrains Mono, monospace" font-size="15" text-anchor="middle">[NewLink]()</text>
+
+    <!-- outcomes -->
+    <rect x="556" y="20" width="224" height="80" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="572" y="44" font-size="16" font-weight="600">invalid, browser</text>
+    <text x="572" y="68" font-size="15" fill="#5b6270"><tspan font-family="JetBrains Mono, monospace">302</tspan> back to the form</text>
+    <text x="572" y="90" font-size="15" fill="#5b6270">with errors and old input</text>
+
+    <rect x="556" y="114" width="224" height="80" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="572" y="148" font-size="16" font-weight="600">invalid, JSON client</text>
+    <text x="572" y="172" font-size="15" fill="#5b6270"><tspan font-family="JetBrains Mono, monospace">422</tspan> with the errors</text>
+
+    <rect x="556" y="208" width="224" height="80" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="572" y="232" font-size="16" font-weight="600">valid</text>
+    <text x="572" y="256" font-size="15" fill="#5b6270">saved, <tspan font-family="JetBrains Mono, monospace">302</tspan> to the list</text>
+    <text x="572" y="278" font-size="15" fill="#5b6270">flash: Link added.</text>
+
+    <!-- arrows -->
+    <line x1="146" y1="154" x2="168" y2="154" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <line x1="310" y1="154" x2="332" y2="154" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <line x1="240" y1="196" x2="240" y2="232" stroke="#5b6270" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="252" y="220" font-size="15" fill="#5b6270">no token</text>
+
+    <line x1="512" y1="154" x2="532" y2="154" stroke="#0089ab" stroke-width="2"/>
+    <line x1="532" y1="60" x2="532" y2="248" stroke="#0089ab" stroke-width="2"/>
+    <line x1="532" y1="60" x2="552" y2="60" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <line x1="532" y1="154" x2="552" y2="154" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <line x1="532" y1="248" x2="552" y2="248" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  </g>
+</svg>

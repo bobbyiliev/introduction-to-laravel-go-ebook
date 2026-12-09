@@ -89,7 +89,7 @@ A Laravel PHP app boots for every request. A Laravel Go app is built once, when 
 
 For each request, the kernel wraps the standard `*http.Request` in a `*web.Request` and answers `/up` right away. Other requests pass the global middleware, the router finds the route, the `web` middleware group handles cookies, the session, CSRF and Inertia, and finally your handler returns a `*web.Response`. The response goes back out through the same middleware. The [request lifecycle guide](https://laravel.com/go/docs/lifecycle) has the details.
 
-<!-- diagram: request-lifecycle: a request enters the kernel (health route /up answered here), passes the global middleware, the router and the web middleware group (cookies, session, CSRF, Inertia), reaches the handler, and the response travels back out through the same middleware -->
+![A request goes down through the kernel, which answers /up itself, the global middleware, the router and the web middleware group with cookies, session, CSRF and Inertia, to your handler, and the response goes back up through the same layers](../assets/images/request-lifecycle.png)
 
 ## Settings in .env
 

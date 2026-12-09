@@ -8,7 +8,7 @@ With Inertia, your routes and handlers stay on the server. A handler loads data 
 
 The first visit gets a full HTML page with the props inside it as JSON. React then takes over in the browser. When the user clicks an Inertia `<Link>`, Inertia sends the request with an `X-Inertia: true` header, and the handler answers with JSON only: the component name and the new props. React swaps the page without a reload. It feels like a single-page app, but you keep server-side routing, sessions, validation and redirects. The PHP and Go editions of Laravel work the same way here, and the React side is the same Inertia you may know from the Laravel PHP starter kits.
 
-<!-- diagram: inertia-request-flow: the first visit returns the root view HTML with the page JSON inside, and later Inertia visits send X-Inertia: true and get only the component name and props as JSON -->
+![The first visit to /links gets a full HTML page from the root view app.html with the page JSON inside, and a later click on an Inertia Link sends X-Inertia: true to the same handler and gets only JSON with the component name and props](../assets/images/inertia-request-flow.png)
 
 ## The starter's React setup
 

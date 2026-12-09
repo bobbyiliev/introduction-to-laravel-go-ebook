@@ -134,7 +134,7 @@ You build **Links**, a small link-sharing site, step by step from an empty app t
 - Tests check the pages, the forms and who may do what.
 - At the end you build the app into one binary and run it with Docker next to PostgreSQL.
 
-<!-- diagram: links-app-overview: the browser talks to the Links app binary (routes, handlers, models), which uses PostgreSQL; a queue worker fetches page titles and a weekly scheduled command sends the digest email -->
+![The browser talks to the web server of the Links app, which has the routes, handlers and models, and the same binary also runs a queue worker that fetches page titles and sends email and a scheduler that starts the weekly digest email, all three using PostgreSQL](../assets/images/links-app-overview.png)
 
 Along the way you use the parts of Laravel Go that most apps need: routing, views, validation, migrations, models, authentication, Inertia with React, queues, mail, scheduling and testing. Each chapter starts from the code at the end of the previous one.
 

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 388" width="800" height="388">
+  <defs>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0089ab"/>
+    </marker>
+  </defs>
+  <rect x="0.75" y="0.75" width="798.5" height="386.5" rx="14" fill="#fbfbf9" stroke="#e3e3df" stroke-width="1.5"/>
+
+  <g font-family="Inter, sans-serif" fill="#1f2328">
+    <!-- request and response -->
+    <text x="76" y="42" font-size="16" font-weight="600" text-anchor="middle">request</text>
+    <line x1="76" y1="62" x2="76" y2="362" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <text x="724" y="42" font-size="16" font-weight="600" text-anchor="middle">response</text>
+    <line x1="724" y1="366" x2="724" y2="66" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+    <!-- layers -->
+    <rect x="130" y="60" width="540" height="50" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="148" y="91" font-size="16" font-weight="600">kernel</text>
+    <text x="652" y="91" font-size="15" fill="#5b6270" text-anchor="end">makes a <tspan font-family="JetBrains Mono, monospace">*web.Request</tspan>, answers <tspan font-family="JetBrains Mono, monospace">/up</tspan></text>
+
+    <rect x="130" y="124" width="540" height="50" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="148" y="155" font-size="16" font-weight="600">global middleware</text>
+    <text x="652" y="155" font-size="15" fill="#5b6270" text-anchor="end">runs for every request</text>
+
+    <rect x="130" y="188" width="540" height="50" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="148" y="219" font-size="16" font-weight="600">router</text>
+    <text x="652" y="219" font-size="15" fill="#5b6270" text-anchor="end">finds the route</text>
+
+    <rect x="130" y="252" width="540" height="50" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="148" y="283" font-size="16" font-weight="600"><tspan font-family="JetBrains Mono, monospace">web</tspan> middleware group</text>
+    <text x="652" y="283" font-size="15" fill="#5b6270" text-anchor="end">cookies, session, CSRF, Inertia</text>
+
+    <rect x="130" y="316" width="540" height="50" rx="10" fill="#e0f4f9" stroke="#0089ab" stroke-width="1.5"/>
+    <text x="148" y="347" font-size="16" font-weight="600">your handler</text>
+    <text x="652" y="347" font-size="15" fill="#5b6270" text-anchor="end">returns a <tspan font-family="JetBrains Mono, monospace">*web.Response</tspan></text>
+  </g>
+</svg>
