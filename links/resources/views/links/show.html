@@ -1,0 +1,22 @@
+{{template "layout" .}}
+
+{{define "head"}}{{head (.Title | default .URL)}}{{end}}
+
+{{define "content"}}
+<h1 class="mb-2 text-2xl font-semibold">{{.Title | default .URL}}</h1>
+<p><a href="{{.URL}}" class="text-blue-700 underline">{{.URL}}</a></p>
+<p class="mt-2 text-sm text-gray-500">{{.Votes}} votes, added {{forHumans .CreatedAt}}</p>
+{{if feature "vote_on_details"}}
+    <form method="POST" action="{{route "links.vote" "link" .ID}}" class="mt-4">
+        {{csrfField}}
+        <button type="submit" class="rounded-md border border-gray-300 px-2 text-sm">▲ Vote</button>
+    </form>
+{{end}}
+{{if can (deleteLink .)}}
+    <form method="POST" action="{{route "links.destroy" "link" .ID}}" class="mt-4">
+        {{csrfField}}
+        {{methodField "DELETE"}}
+        <button type="submit" class="text-sm text-red-600">Delete</button>
+    </form>
+{{end}}
+{{end}}

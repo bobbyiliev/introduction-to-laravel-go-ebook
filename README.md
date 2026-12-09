@@ -38,6 +38,10 @@ Released versions are on the [releases page](https://github.com/bobbyiliev/intro
 - [Views and Templates](ebook/en/content/006-views-and-templates.md)
 - [Requests and Validation](ebook/en/content/007-requests-and-validation.md)
 - [Database, Migrations and Seeding](ebook/en/content/008-database-migrations-and-seeding.md)
+- [Models and the Query Builder](ebook/en/content/009-models-and-the-query-builder.md)
+- [Authentication and Authorization](ebook/en/content/010-authentication-and-authorization.md)
+- [Inertia and React](ebook/en/content/011-inertia-and-react.md)
+- [Queues and Jobs](ebook/en/content/012-queues-and-jobs.md)
 
 ## Sponsors
 

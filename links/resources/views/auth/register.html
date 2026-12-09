@@ -1,0 +1,30 @@
+{{template "layout" .}}
+
+{{define "head"}}{{head "Register"}}{{end}}
+
+{{define "content"}}
+<h1 class="mb-4 text-2xl font-semibold">Register</h1>
+<form method="POST" action="{{route "register"}}" class="space-y-4">
+    {{csrfField}}
+    <div>
+        <label for="name" class="block text-sm font-medium">Name</label>
+        <input id="name" name="name" value="{{old "name"}}" class="w-full rounded-md border border-gray-300 p-2">
+        {{with error "name"}}<p class="text-sm text-red-600">{{.}}</p>{{end}}
+    </div>
+    <div>
+        <label for="email" class="block text-sm font-medium">Email</label>
+        <input id="email" name="email" type="email" value="{{old "email"}}" class="w-full rounded-md border border-gray-300 p-2">
+        {{with error "email"}}<p class="text-sm text-red-600">{{.}}</p>{{end}}
+    </div>
+    <div>
+        <label for="password" class="block text-sm font-medium">Password</label>
+        <input id="password" name="password" type="password" class="w-full rounded-md border border-gray-300 p-2">
+        {{with error "password"}}<p class="text-sm text-red-600">{{.}}</p>{{end}}
+    </div>
+    <div>
+        <label for="password_confirmation" class="block text-sm font-medium">Confirm password</label>
+        <input id="password_confirmation" name="password_confirmation" type="password" class="w-full rounded-md border border-gray-300 p-2">
+    </div>
+    <button type="submit" class="rounded-md bg-gray-900 px-3 py-1.5 text-white">Register</button>
+</form>
+{{end}}
