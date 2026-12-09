@@ -34,6 +34,10 @@ Released versions are on the [releases page](https://github.com/bobbyiliev/intro
 - [Go for Laravel Developers](ebook/en/content/002-go-for-laravel-developers.md)
 - [Your First App](ebook/en/content/003-your-first-app.md)
 - [Project Structure and Configuration](ebook/en/content/004-project-structure-and-configuration.md)
+- [Routing and Handlers](ebook/en/content/005-routing-and-handlers.md)
+- [Views and Templates](ebook/en/content/006-views-and-templates.md)
+- [Requests and Validation](ebook/en/content/007-requests-and-validation.md)
+- [Database, Migrations and Seeding](ebook/en/content/008-database-migrations-and-seeding.md)
 
 ## Sponsors
 
