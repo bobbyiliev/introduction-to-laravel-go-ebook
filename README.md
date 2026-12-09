@@ -42,6 +42,10 @@ Released versions are on the [releases page](https://github.com/bobbyiliev/intro
 - [Authentication and Authorization](ebook/en/content/010-authentication-and-authorization.md)
 - [Inertia and React](ebook/en/content/011-inertia-and-react.md)
 - [Queues and Jobs](ebook/en/content/012-queues-and-jobs.md)
+- [Mail and Scheduling](ebook/en/content/013-mail-and-scheduling.md)
+- [Testing](ebook/en/content/014-testing.md)
+- [Deployment](ebook/en/content/015-deployment.md)
+- [Going Further](ebook/en/content/016-going-further.md)
 
 ## Sponsors
 
