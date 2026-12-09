@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0089ab"/>
+    </marker>
+  </defs>
+  <rect x="0.75" y="0.75" width="798.5" height="418.5" rx="14" fill="#fbfbf9" stroke="#e3e3df" stroke-width="1.5"/>
+
+  <g font-family="Inter, sans-serif" fill="#1f2328">
+    <!-- browser -->
+    <rect x="20" y="40" width="160" height="80" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="100" y="74" font-size="15" fill="#5b6270" text-anchor="middle">browser</text>
+    <text x="100" y="98" font-family="JetBrains Mono, monospace" font-size="15" font-weight="600" text-anchor="middle">POST /links</text>
+
+    <!-- Store handler -->
+    <rect x="250" y="20" width="260" height="120" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="266" y="48" font-family="JetBrains Mono, monospace" font-size="16" font-weight="600">links.Store</text>
+    <text x="266" y="76" font-size="15" fill="#5b6270">1. <tspan font-family="JetBrains Mono, monospace" fill="#1f2328">model.Create</tspan></text>
+    <text x="266" y="100" font-size="15" fill="#5b6270">2. <tspan font-family="JetBrains Mono, monospace" fill="#1f2328">queue.Dispatch</tspan></text>
+    <text x="266" y="124" font-size="15" fill="#5b6270">3. redirect at once</text>
+
+    <!-- jobs table -->
+    <rect x="250" y="190" width="260" height="64" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="380" y="216" font-size="15" fill="#5b6270" text-anchor="middle">table</text>
+    <text x="380" y="240" font-family="JetBrains Mono, monospace" font-size="16" font-weight="600" text-anchor="middle">jobs</text>
+
+    <!-- worker -->
+    <rect x="250" y="310" width="260" height="90" rx="10" fill="#e0f4f9" stroke="#0089ab" stroke-width="1.5"/>
+    <text x="380" y="346" font-size="16" font-weight="600" text-anchor="middle">queue worker</text>
+    <text x="380" y="372" font-family="JetBrains Mono, monospace" font-size="15" text-anchor="middle">FetchTitle.Handle</text>
+
+    <!-- linked page -->
+    <rect x="20" y="315" width="160" height="80" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="100" y="349" font-size="15" fill="#5b6270" text-anchor="middle">the linked page</text>
+    <text x="100" y="373" font-family="JetBrains Mono, monospace" font-size="15" font-weight="600" text-anchor="middle">https://go.dev</text>
+
+    <!-- links table -->
+    <rect x="580" y="140" width="200" height="140" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="680" y="204" font-size="15" fill="#5b6270" text-anchor="middle">table</text>
+    <text x="680" y="228" font-family="JetBrains Mono, monospace" font-size="16" font-weight="600" text-anchor="middle">links</text>
+
+    <!-- arrows -->
+    <line x1="182" y1="80" x2="246" y2="80" stroke="#0089ab" stroke-width="2" marker-start="url(#arrow-cyan)" marker-end="url(#arrow-cyan)"/>
+
+    <line x1="380" y1="142" x2="380" y2="186" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <text x="392" y="170" font-size="15" fill="#5b6270">a <tspan font-family="JetBrains Mono, monospace">FetchTitle</tspan> job</text>
+
+    <line x1="380" y1="256" x2="380" y2="306" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <text x="392" y="287" font-size="15" fill="#5b6270">takes the job</text>
+
+    <line x1="248" y1="355" x2="184" y2="355" stroke="#0089ab" stroke-width="2" marker-start="url(#arrow-cyan)" marker-end="url(#arrow-cyan)"/>
+    <text x="216" y="343" font-size="15" fill="#5b6270" text-anchor="middle">fetch</text>
+
+    <path d="M512,60 H680 V136" fill="none" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <text x="596" y="50" font-size="15" fill="#5b6270" text-anchor="middle">saves the link</text>
+
+    <path d="M512,355 H680 V284" fill="none" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <text x="596" y="380" font-size="15" fill="#5b6270" text-anchor="middle">updates the title</text>
+  </g>
+</svg>

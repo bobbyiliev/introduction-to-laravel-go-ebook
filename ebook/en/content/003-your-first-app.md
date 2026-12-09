@@ -206,7 +206,7 @@ laravel dev
 
 The server and the queue worker use a file watcher called air. The very first `laravel dev` downloads it, so it can take half a minute to start. The `build.bin is deprecated` warning comes from the starter's air settings and does no harm.
 
-<!-- diagram: laravel-dev: the laravel dev command starts three processes, the server (air rebuilds the app on port 8000), the queue worker and Vite (port 5173), and the browser talks to the server and to Vite -->
+![The laravel dev command starts three processes, the server with your app on port 8000 and the queue worker, which air rebuilds when you save, and Vite with the CSS and React on port 5173, and the browser talks to the server and to Vite](../assets/images/laravel-dev.png)
 
 Open http://127.0.0.1:8000 in your browser. You see the welcome page with a "Let's get started" box, links to the documentation and to Laravel Go, and the version line `Laravel Go v0.3.0`. The terminal logs each request, such as `[server] GET     200  /  18.3ms`.
 

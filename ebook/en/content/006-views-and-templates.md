@@ -222,7 +222,7 @@ Open http://127.0.0.1:8000 in your browser. It lands on the list of links. Part 
 
 `{{head "Latest links"}}` adds the app name to the title. `route` builds full URLs from the host of the request. In debug mode Laravel reads views from disk on every change, so saving a view needs no restart, and the browser page reloads by itself.
 
-<!-- diagram: view-rendering: the Index handler passes IndexPage to web.View("links.index"), index.html renders layout.html and fills its head and content blocks, and the result is one HTML page -->
+![The links.Index handler renders links/index.html with web.View and an IndexPage, index.html renders layout.html and its define blocks fill the layout's head and content blocks, and the result is one HTML page](../assets/images/view-rendering.png)
 
 ## Escaping
 

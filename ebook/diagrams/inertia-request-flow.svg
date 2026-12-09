@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280">
+  <defs>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0089ab"/>
+    </marker>
+  </defs>
+  <rect x="0.75" y="0.75" width="798.5" height="278.5" rx="14" fill="#fbfbf9" stroke="#e3e3df" stroke-width="1.5"/>
+
+  <g font-family="Inter, sans-serif" fill="#1f2328">
+    <!-- first visit -->
+    <rect x="20" y="20" width="210" height="110" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="36" y="48" font-size="16" font-weight="600">first visit</text>
+    <text x="36" y="76" font-family="JetBrains Mono, monospace" font-size="15">GET /links</text>
+
+    <!-- inertia visit -->
+    <rect x="20" y="150" width="210" height="110" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="36" y="178" font-size="16" font-weight="600">click on a <tspan font-family="JetBrains Mono, monospace">&lt;Link&gt;</tspan></text>
+    <text x="36" y="206" font-family="JetBrains Mono, monospace" font-size="15">GET /links?page=2</text>
+    <text x="36" y="230" font-family="JetBrains Mono, monospace" font-size="15" fill="#0089ab" font-weight="600">X-Inertia: true</text>
+
+    <!-- handler -->
+    <rect x="270" y="20" width="220" height="240" rx="10" fill="#e0f4f9" stroke="#0089ab" stroke-width="1.5"/>
+    <text x="380" y="112" font-size="15" fill="#5b6270" text-anchor="middle">the same handler</text>
+    <g font-family="JetBrains Mono, monospace" font-size="15" text-anchor="middle">
+      <text x="380" y="144" font-weight="600">inertia.Render(</text>
+      <text x="380" y="166" font-weight="600">"Links/Index",</text>
+      <text x="380" y="188" font-weight="600">props)</text>
+    </g>
+
+    <!-- full page -->
+    <rect x="530" y="20" width="250" height="110" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="546" y="48" font-size="16" font-weight="600">full HTML page</text>
+    <text x="546" y="76" font-size="15" fill="#5b6270">from the root view <tspan font-family="JetBrains Mono, monospace">app.html</tspan></text>
+    <text x="546" y="100" font-size="15" fill="#5b6270">with the page JSON inside</text>
+
+    <!-- JSON only -->
+    <rect x="530" y="150" width="250" height="110" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="546" y="178" font-size="16" font-weight="600">JSON only</text>
+    <text x="546" y="206" font-size="15" fill="#5b6270">component name and props</text>
+    <text x="546" y="230" font-size="15" fill="#5b6270">React swaps the page</text>
+
+    <!-- arrows -->
+    <line x1="232" y1="75" x2="266" y2="75" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <line x1="492" y1="75" x2="526" y2="75" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <line x1="232" y1="205" x2="266" y2="205" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+    <line x1="492" y1="205" x2="526" y2="205" stroke="#0089ab" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  </g>
+</svg>

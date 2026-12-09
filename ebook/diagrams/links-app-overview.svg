@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360">
+  <defs>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0089ab"/>
+    </marker>
+  </defs>
+  <rect x="0.75" y="0.75" width="798.5" height="358.5" rx="14" fill="#fbfbf9" stroke="#e3e3df" stroke-width="1.5"/>
+
+  <g font-family="Inter, sans-serif" fill="#1f2328">
+    <!-- browser -->
+    <rect x="20" y="58" width="134" height="80" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="87" y="104" font-size="16" font-weight="600" text-anchor="middle">browser</text>
+
+    <!-- the app binary -->
+    <rect x="200" y="20" width="320" height="320" rx="10" fill="#f1f2f4" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="216" y="44" font-size="16" font-weight="600">Links app, one binary</text>
+
+    <rect x="216" y="58" width="288" height="80" rx="10" fill="#e0f4f9" stroke="#0089ab" stroke-width="1.5"/>
+    <text x="360" y="92" font-size="16" font-weight="600" text-anchor="middle">web server</text>
+    <text x="360" y="116" font-size="15" fill="#5b6270" text-anchor="middle">routes, handlers, models</text>
+
+    <rect x="216" y="152" width="288" height="80" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="360" y="186" font-size="16" font-weight="600" text-anchor="middle">queue worker</text>
+    <text x="360" y="210" font-size="15" fill="#5b6270" text-anchor="middle">fetches page titles, sends email</text>
+
+    <rect x="216" y="246" width="288" height="80" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="360" y="280" font-size="16" font-weight="600" text-anchor="middle">scheduler</text>
+    <text x="360" y="304" font-size="15" fill="#5b6270" text-anchor="middle">starts the weekly digest email</text>
+
+    <!-- database -->
+    <rect x="586" y="58" width="194" height="268" rx="10" fill="#ffffff" stroke="#c9ccd1" stroke-width="1.5"/>
+    <text x="683" y="186" font-size="16" font-weight="600" text-anchor="middle">PostgreSQL</text>
+    <text x="683" y="210" font-size="15" fill="#5b6270" text-anchor="middle">links, users, jobs</text>
+
+    <!-- arrows -->
+    <line x1="156" y1="98" x2="212" y2="98" stroke="#0089ab" stroke-width="2" marker-start="url(#arrow-cyan)" marker-end="url(#arrow-cyan)"/>
+    <line x1="506" y1="98" x2="582" y2="98" stroke="#0089ab" stroke-width="2" marker-start="url(#arrow-cyan)" marker-end="url(#arrow-cyan)"/>
+    <line x1="506" y1="192" x2="582" y2="192" stroke="#0089ab" stroke-width="2" marker-start="url(#arrow-cyan)" marker-end="url(#arrow-cyan)"/>
+    <line x1="506" y1="286" x2="582" y2="286" stroke="#0089ab" stroke-width="2" marker-start="url(#arrow-cyan)" marker-end="url(#arrow-cyan)"/>
+  </g>
+</svg>

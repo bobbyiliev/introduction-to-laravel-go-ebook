@@ -6,7 +6,7 @@ A queue lets your app finish slow work after the response has gone out. In this 
 
 Downloading another website can take seconds, and the site may be down. If the `Store` handler did it, the user would wait for every slow page, and a dead site would turn into an error page. Instead, `Store` puts a job on a queue and redirects at once. A separate process, the queue worker, takes jobs from the queue and runs them. When a job fails, the worker can try it again later.
 
-<!-- diagram: queue-flow: the Store handler saves the link and pushes a FetchTitle job into the jobs table, then redirects; the queue worker takes the job from the table, fetches the page and updates the link's title -->
+![The links.Store handler saves the link in the links table, pushes a FetchTitle job into the jobs table and redirects at once, and then the queue worker takes the job, fetches the linked page and updates the link's title in the links table](../assets/images/queue-flow.png)
 
 Laravel Go has the same queue drivers as Laravel PHP. A new app uses the `database` driver, set by `QUEUE_CONNECTION=database` in `.env`. Jobs wait in the `jobs` table, and jobs that failed for good go to `failed_jobs`. The starter's `create_jobs_table` migration created both tables when you first ran `laravel migrate`.
 
@@ -136,7 +136,7 @@ Open `handlers/links/links.go` and add `go.laravel.com/queue` and `app/jobs` to 
 [queue] jobs.FetchTitle  370.1ms
 ```
 
-The page you land on may still show the URL, because the job ran after the redirect. Reload, and the title is there:
+The page you land on may still show the URL, because the job ran after the redirect. Reload the page and the title is there. You can also check it in the database:
 
 ```bash
 docker exec links-db psql -U postgres links -c "select id, title, url from links where url = 'https://go.dev'"
@@ -149,7 +149,7 @@ docker exec links-db psql -U postgres links -c "select id, title, url from links
 (1 row)
 ```
 
-In production you run the worker yourself, as its own process: `laravel queue:work` in development, or `./app queue:work` with the built binary, as the Deployment chapter shows. To see it on its own, stop `laravel dev` with Ctrl+C and start only the web server with `laravel serve`. Post `https://www.postgresql.org` without a title. The job waits in the `jobs` table, because no worker is running:
+Outside `laravel dev` you run the worker yourself, as its own process: `laravel queue:work` during development, or `./app queue:work` with the built binary in production, as the Deployment chapter shows. To see it on its own, stop `laravel dev` with Ctrl+C and start only the web server with `laravel serve`. Post `https://www.postgresql.org` without a title. The job waits in the `jobs` table, because no worker is running:
 
 ```bash
 docker exec links-db psql -U postgres links -c "select id, queue, attempts from jobs"
