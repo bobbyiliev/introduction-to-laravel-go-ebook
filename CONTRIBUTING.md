@@ -1,48 +1,26 @@
 # Contributing
 
-## Pull Requests
+Thank you for helping to improve this book.
 
-### Creating a Pull Request
+## Pull requests
 
-This book has been designed so that people can easily expand it.
-To request us to review changes that you create, you will need to create a pull request.
-Creating a pull request is described in
- [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-create-a-pull-request-on-github).
+To suggest a change, open a pull request. If you have not done that before, [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-create-a-pull-request-on-github) shows how.
 
-### File Location/Types
+The chapters are the Markdown files in [`ebook/en/content`](ebook/en/content). They are built into a PDF and an EPUB in the order of their file names. The finished example app from the book, the links app, is in [`links`](links).
 
-### [`ebook`](./ebook)
+Every pull request builds the eBook, so you can see if a change breaks the build before it is merged.
 
-This directory holds all of the translations of the eBook.
+## Writing chapters
 
-### [`ebook/{LANG}`](./ebook/{LANG})
+- Run every command with the Laravel Go version the book uses and paste the real output in a `text` block right after it.
+- Give every code block a language: `bash` for commands (without a `$` prompt), `text` for output, and `go`, `html`, `tsx`, `json` or `dockerfile` for files.
+- Use specific versions and image tags such as `postgres:19`, not `latest`.
+- Write in plain English with short sentences, so readers whose first language is not English can follow. Avoid emoji.
 
-In the `ebook` directory we have the translations of the eBook in different languages.
+## Building the eBook
 
-If you are adding a new translation, make sure to make a copy of the `./ebook/en` directory and use the language code as the new directory name.
+The eBook is built with [Ibis Next](https://github.com/Hi-Folks/ibis-next). See the [Build the eBook](README.md#build-the-ebook) section of the README for the steps.
 
-### [`ebook/{LANG}/content`](./ebook/{LANG}/content)
+## Issues
 
-All the Markdown files for the 'Laravel Tips and Tricks' eBook are located within the [`content`](./content) directory for the specific language.
-
-For example if you are adding a Bulgarian translation copy the `./ebook/en` folder to `./ebook/bg`, translate the `.md` files in the `content` directory and submit a PR.
-
-### PDF Generation
-
-The project uses [Ibis](https://github.com/themsaid/ibis/) developed by [Mohamed Said](https://github.com/themsaid).
-
-Make sure to follow the steps on how to get Ibis installed and how to use it here:
-
-[Getting started with Ibis](https://github.com/themsaid/ibis/#installation)
-
-## Issue Creation
-
-In the event that you have an issue using the guide or have a suggestion for a change but don't want to contribute changes,
- we are more than happy to help.
-Make sure that when you create your issue, it follows the format for the type of issue you select
- (it has individual templates for each issue type).
-
-Issue template types include the following:
- - Bug Reporting
- - Feature Requests
- - Help Requests
+If you find a mistake or have an idea for the book but do not want to change it yourself, open an issue. Pick the template that fits: bug report, feature request or help request.
