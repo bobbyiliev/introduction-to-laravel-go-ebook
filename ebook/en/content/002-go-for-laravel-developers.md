@@ -149,19 +149,19 @@ Tags, a pointer receiver and pointers to fields meet in the validation structs f
 
 ```go
 type NewLink struct {
-	Title string `json:"title"`
-	URL   string `json:"url"`
+	Title *string `json:"title"`
+	URL   string  `json:"url"`
 }
 
 func (f *NewLink) Rules() validation.Rules {
 	return validation.For(f,
-		rule.Field(&f.Title, rule.Required, rule.Max(255)),
-		rule.Field(&f.URL, rule.Required, rule.URL),
+		rule.Field(&f.Title, rule.Max(255)),
+		rule.Field(&f.URL, rule.Required, rule.URL, rule.Max(2048)),
 	)
 }
 ```
 
-`&f.Title` is a pointer to the `Title` field. Laravel Go uses it to find the field's `json` name, so a misspelled field is a compile error.
+`&f.Title` is a pointer to the `Title` field. Laravel Go uses it to find the field's `json` name, so a misspelled field is a compile error. `Title` itself is a `*string` because the title is optional: when the form leaves it out or sends it empty, it is `nil`.
 
 ## Slices and maps
 
