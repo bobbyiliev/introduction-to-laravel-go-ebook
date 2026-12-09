@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; padding: 0; background: #0c0c0d; }
+  svg { display: block; }
+  .mono { font-family: 'JetBrains Mono', monospace; }
+  .sans { font-family: 'Inter', sans-serif; }
+</style>
+</head>
+<body>
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.1" fill="#1c1c1e"/>
+    </pattern>
+    <radialGradient id="glow" cx="30%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#17171a"/>
+      <stop offset="1" stop-color="#0c0c0d"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+
+  <!-- request flow: route, handler, model -->
+  <g fill="none" stroke="#3a3a3f" stroke-width="3">
+    <rect x="740" y="452" width="120" height="60" rx="9"/>
+    <rect x="1040" y="452" width="120" height="60" rx="9"/>
+    <path d="M860 482h24m-8 -7l8 7l-8 7"/>
+    <path d="M1016 482h24m-8 -7l8 7l-8 7"/>
+  </g>
+  <rect x="890" y="452" width="120" height="60" rx="9" fill="none" stroke="#00add8" stroke-width="3" opacity="0.85"/>
+  <g class="mono" font-size="19" fill="#3a3a3f" text-anchor="middle">
+    <text x="800" y="488">route</text>
+    <text x="1100" y="488">model</text>
+  </g>
+  <text class="mono" x="950" y="488" font-size="19" fill="#00add8" opacity="0.85" text-anchor="middle">handler</text>
+
+  <!-- label -->
+  <text class="mono" x="80" y="118" font-size="26" font-weight="500" fill="#00add8" letter-spacing="4">&gt;_ OPEN-SOURCE EBOOK</text>
+
+  <!-- title -->
+  <g class="sans" font-weight="700" letter-spacing="-2">
+    <text x="78" y="252" font-size="72" fill="#f2efe8">Introduction to</text>
+    <text x="70" y="385" font-size="128" fill="#00add8">Laravel Go</text>
+  </g>
+
+  <!-- subtitle -->
+  <text class="sans" x="80" y="450" font-weight="300" font-size="36" fill="#c9c6bf">Build fast web apps</text>
+  <text class="sans" x="80" y="500" font-weight="300" font-size="36" fill="#c9c6bf">with Laravel and Go</text>
+
+  <!-- footer -->
+  <text class="mono" x="80" y="575" font-size="24" fill="#a9a6a0" letter-spacing="1">laravel.bobby.sh · Bobby Iliev · 2027 edition</text>
+</svg>
+</body>
+</html>
