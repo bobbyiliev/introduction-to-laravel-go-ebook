@@ -1,0 +1,11 @@
+{{template "mail::layout" .}}
+
+{{define "content"}}
+<h1>This week's top links</h1>
+<ol>
+    {{range .Links}}
+        <li><a href="{{.URL}}">{{.Title | default .URL}}</a> ({{.Votes}} votes)</li>
+    {{end}}
+</ol>
+{{template "mail::button" (dict "Label" "See all links" "URL" (route "links.index"))}}
+{{end}}

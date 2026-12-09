@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        {{block "head" .}}{{head}}{{end}}
+        {{vite "resources/css/app.css"}}
+    </head>
+    <body class="bg-gray-50 text-gray-900">
+        <nav class="mx-auto flex max-w-2xl items-center justify-between p-4">
+            <a href="{{route "links.index"}}" class="text-lg font-semibold">{{config.App.Name}}</a>
+            <div class="flex items-center gap-3 text-sm">
+                {{with user}}
+                    <span>{{.Name}}</span>
+                    <form method="POST" action="{{route "logout"}}">
+                        {{csrfField}}
+                        <button type="submit">Log out</button>
+                    </form>
+                    <a href="{{route "links.create"}}" class="rounded-md bg-gray-900 px-3 py-1.5 text-white">Submit a link</a>
+                {{else}}
+                    <a href="{{route "login"}}">Log in</a>
+                    <a href="{{route "register"}}">Register</a>
+                {{end}}
+            </div>
+        </nav>
+        <main class="mx-auto max-w-2xl p-4">
+            {{with session "status"}}
+                <p class="mb-4 rounded-md bg-green-100 p-3 text-green-800">{{.}}</p>
+            {{end}}
+            {{block "content" .}}{{end}}
+        </main>
+    </body>
+</html>

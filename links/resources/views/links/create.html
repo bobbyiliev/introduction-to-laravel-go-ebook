@@ -1,0 +1,21 @@
+{{template "layout" .}}
+
+{{define "head"}}{{head "Submit a link"}}{{end}}
+
+{{define "content"}}
+<h1 class="mb-4 text-2xl font-semibold">Submit a link</h1>
+<form method="POST" action="{{route "links.store"}}" class="space-y-4">
+    {{csrfField}}
+    <div>
+        <label for="url" class="block text-sm font-medium">URL</label>
+        <input id="url" name="url" value="{{old "url"}}" class="w-full rounded-md border border-gray-300 p-2">
+        {{with error "url"}}<p class="text-sm text-red-600">{{.}}</p>{{end}}
+    </div>
+    <div>
+        <label for="title" class="block text-sm font-medium">Title (optional)</label>
+        <input id="title" name="title" value="{{old "title"}}" class="w-full rounded-md border border-gray-300 p-2">
+        {{with error "title"}}<p class="text-sm text-red-600">{{.}}</p>{{end}}
+    </div>
+    <button type="submit" class="rounded-md bg-gray-900 px-3 py-1.5 text-white">Submit</button>
+</form>
+{{end}}
