@@ -1,0 +1,32 @@
+{
+  "front": "../cover/cover.html",
+  "accent": "#00add8",
+  "front_replace": {
+    "OPEN-SOURCE EBOOK": "OPEN-SOURCE BOOK"
+  },
+  "spine": [
+    "Introduction to",
+    "Laravel Go"
+  ],
+  "author": "Bobby Iliev",
+  "website": "bobbyiliev.com",
+  "headline": [
+    "Laravel, now",
+    "in Go."
+  ],
+  "blurb": [
+    "This book teaches you Laravel Go, the Go edition of the Laravel framework. It explains the parts of Go you need, then you build one web app step by step, from the first route to a single binary in a Docker image.",
+    "It is for developers who know a little Laravel PHP and have never written Go. Every command was run on Laravel Go 0.3 with Go 1.27 and PostgreSQL 19."
+  ],
+  "learn": [
+    "Go for Laravel developers",
+    "Routes, handlers and views",
+    "Validation and forms",
+    "Migrations and models",
+    "Users and policies",
+    "Inertia and React",
+    "Queues, mail and scheduling",
+    "Testing and deployment"
+  ],
+  "author_bio": "Bobby Iliev has worked as a Linux DevOps Engineer since 2014. A Linux lover and a supporter of open source, he shares what he learns at bobbyiliev.com."
+}
